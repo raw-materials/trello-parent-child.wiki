@@ -1,1 +1,0 @@
-[Developer Notes](https://github.com/handsomecode/handsome-trello/wiki/Developer-Notes)
