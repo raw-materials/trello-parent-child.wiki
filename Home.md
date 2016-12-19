@@ -85,7 +85,7 @@ $ npm install
 
 ## Build & Run
 
-You need use gulp for building the source extension packages for all browsers:
+You need to use `gulp` for building the source extension packages for all supported browsers:
 ​
 ```bash
 $ gulp
